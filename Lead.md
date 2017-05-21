@@ -1,0 +1,1 @@
+Advertising NA is recently adopting Lead object, however, rest of the BUs have been utilizing Lead object for quite a while, therefore we will talk about how it was set up in different BUs and how we will set it up for Advertising NA. 
