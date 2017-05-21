@@ -1,0 +1,1 @@
+### Now we will talk about all standard and custom objects that are being used heavily and often. 
